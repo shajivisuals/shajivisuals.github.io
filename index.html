@@ -488,11 +488,46 @@ opacity:0;transform:translateY(14px) scale(.9);animation:geChip 10s ease infinit
 @media(max-width:900px){.svc,.ind{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.svc,.ind{grid-template-columns:1fr}.qf{grid-template-columns:1fr}.trust-t img{height:40px}}
 @media(prefers-reduced-motion:reduce){.trust-t{animation:none}}
-</style><style>.hq{white-space:nowrap}.hq-s{display:none}@media(max-width:600px){.hq-l{display:none}.hq-s{display:inline}}</style></head><body>
+</style><style>.hq{white-space:nowrap}.hq-s{display:none}@media(max-width:600px){.hq-l{display:none}.hq-s{display:inline}}</style><style>
+nav.top .mega{position:absolute;left:0;right:0;top:100%;z-index:29;background:linear-gradient(180deg,rgba(7,16,52,.98),rgba(6,10,34,.98));border-top:1px solid rgba(1,175,233,.65);border-bottom:1px solid rgba(255,255,255,.1);
+box-shadow:0 40px 80px rgba(0,0,0,.6),0 0 60px rgba(1,175,233,.12);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s ease,transform .22s ease,visibility .22s}
+nav.top .mega.open{opacity:1;visibility:visible;transform:none}
+.mega-in{max-width:1100px;margin:0 auto;padding:28px 24px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.mc{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px 22px;min-height:230px;border-radius:12px;background:#050a28;border:1px solid rgba(255,255,255,.08);overflow:hidden;color:#fff;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s}
+.mc-img{display:block;width:100%;height:120px;margin:0 -16px 14px;overflow:hidden;position:relative;width:calc(100% + 32px);-webkit-mask:linear-gradient(180deg,#000 55%,transparent);mask:linear-gradient(180deg,#000 55%,transparent)}
+.mc-img img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;transform:scale(1.05) rotate(-2deg);transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.mc b{font:700 1.1rem/1.25 'Inter Tight',sans-serif;letter-spacing:-.01em;margin-top:-26px;position:relative;text-shadow:0 2px 14px #000}
+.mc small{display:block;margin-top:8px;font-size:12.5px;color:rgba(255,255,255,.62);position:relative}
+.mc i{position:absolute;left:12px;right:12px;bottom:0;height:4px;border-radius:4px 4px 0 0;background:#01afe9;transform:scaleX(.55);transform-origin:center;transition:transform .35s ease,box-shadow .35s}
+.mc:hover,.mc:focus-visible{transform:translateY(-6px);border-color:rgba(1,175,233,.7);box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 30px rgba(1,175,233,.3)}
+.mc:hover i,.mc:focus-visible i{transform:scaleX(1);box-shadow:0 0 16px #01afe9}
+.mc:hover .mc-img img{transform:scale(1.14) rotate(0);opacity:1}
+.mc-g{justify-content:center;background:linear-gradient(135deg,#0a2b7a,#01afe9)}
+.mc-g b{margin-top:0}.mc-ic{display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.18);font:700 28px/1 'Inter Tight';margin-bottom:14px}
+.pill a.mopen{background:rgba(255,255,255,.13);color:#fff;box-shadow:inset 0 -2px 0 #01afe9}
+@media(max-width:1199px){nav.top .mega{display:none}}
+@media(prefers-reduced-motion:reduce){nav.top .mega,.mc,.mc i,.mc-img img{transition:none}}
+</style><style>
+.cl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:980px;margin:44px auto 0;perspective:900px}
+.cl-t{aspect-ratio:2/1;border-radius:18px;background:#fff;display:grid;place-items:center;padding:18px 22px;box-shadow:0 20px 50px rgba(0,0,0,.45);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.cl-t:nth-child(odd){transform:rotateY(8deg) rotateX(4deg)}.cl-t:nth-child(even){transform:rotateY(-8deg) rotateX(4deg)}
+.cl-t:hover{transform:rotateY(0) rotateX(0) translateY(-8px) scale(1.05);box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 40px rgba(1,175,233,.5)}
+.cl-t img{max-width:100%;max-height:100%;object-fit:contain}
+.cl-sub{text-align:center;margin-top:64px}
+.cl-work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:6px}
+.cl-w{position:relative;display:flex;flex-direction:column;padding:0 0 22px;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:rgba(14,20,52,.5);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.cl-im{display:grid;grid-template-columns:1fr 1fr;gap:2px;height:230px;overflow:hidden}
+.cl-im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.cl-w:hover .cl-im img{transform:scale(1.08)}
+.cl-w b{font:700 1.3rem/1.2 'Inter Tight',sans-serif;margin:18px 22px 0}.cl-w small{margin:6px 22px 0;color:rgba(255,255,255,.65);font-size:14px}
+.cl-w i{font-style:normal;margin:14px 22px 0;color:#01afe9;font-weight:600;font-size:14.5px}
+.cl-w:hover{transform:translateY(-8px);border-color:rgba(1,175,233,.7);box-shadow:0 0 40px rgba(1,175,233,.3),0 24px 50px rgba(0,0,0,.45)}
+@media(max-width:800px){.cl-grid{grid-template-columns:1fr 1fr}.cl-work{grid-template-columns:1fr}}
+</style></head><body>
 <div class="glow" id="glow"></div>
 <nav class="top"><a class="brand" href="/"><img src="/logo-mark.webp" data-local="logo-mark.webp" alt="Shaji visuals logo"><span>Shaji visuals<small>Marketing &amp; Branding</small></span></a>
-<div class="pill" id="pill"><a href="/" class="on" aria-current="page">Home</a><a href="/about-us/">About</a><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/marketing-case-studies/">Case Studies</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a></div><div style="display:flex;gap:10px"><a class="btn hq" href="/contact-us/"><span class="hq-l">Get a Free Quote</span><span class="hq-s">Free Quote</span></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button></div></nav>
-<div class="sheet" id="sheet"><a href="/" aria-current="page">Home</a><a href="/about-us/">About</a><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/marketing-case-studies/">Case Studies</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a><a href="/contact-us/">Contact</a></div>
+<div class="pill" id="pill"><a href="/" class="on" aria-current="page">Home</a><a href="/about-us/">About</a><a data-m="services" href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a data-m="cases" href="/marketing-case-studies/">Case Studies</a><a href="/#clients">Clients</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a></div><div style="display:flex;gap:10px"><a class="btn hq" href="/contact-us/"><span class="hq-l">Get a Free Quote</span><span class="hq-s">Free Quote</span></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button></div><div class="mega" data-m="services" role="region" aria-label="Services menu"><div class="mega-in"><a class="mc" href="/graphic-design/"><span class="mc-img"><img src="/sv02.jpg" alt="" loading="lazy" style="object-position:top"></span><b>Graphic Design for Social Media</b><small>Posts, ads &amp; posters</small><i></i></a><a class="mc" href="/pinterest-marketing/"><span class="mc-img"><img src="/pk04.jpg" alt="" loading="lazy" style="object-position:top"></span><b>Pinterest Marketing</b><small>Pins, SEO &amp; ads</small><i></i></a><a class="mc" href="/meta-ads/"><span class="mc-img"><img src="/sv05.jpg" alt="" loading="lazy" style="object-position:top"></span><b>Meta Ads</b><small>Facebook &amp; Instagram</small><i></i></a><a class="mc mc-g" href="/services/#pricing"><span class="mc-ic">$</span><b>Pricing &amp; Packages</b><small>Starting prices</small><i></i></a></div></div><div class="mega" data-m="cases" role="region" aria-label="Case studies menu"><div class="mega-in"><a class="mc" href="/marketing-case-studies/#pinterest"><span class="mc-img"><img src="/pin-campaign.webp" alt="" loading="lazy" style="object-position:left top"></span><b>Pinterest Ads Case Study</b><small>$168 → $11.27K · 67× ROAS</small><i></i></a><a class="mc" href="/marketing-case-studies/#meta"><span class="mc-img"><img src="/sv03.jpg" alt="" loading="lazy" style="object-position:top"></span><b>Meta Ads</b><small>Facebook &amp; Instagram campaigns</small><i></i></a><a class="mc mc-g" href="/client-review-submit/"><span class="mc-ic">★</span><b>Client Reviews</b><small>Read or leave a review</small><i></i></a></div></div></nav>
+<div class="sheet" id="sheet"><a href="/" aria-current="page">Home</a><a href="/about-us/">About</a><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/marketing-case-studies/">Case Studies</a><a href="/#clients">Clients</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a><a href="/contact-us/">Contact</a></div>
 <div class="lb" id="lb" hidden><img alt=""></div>
 <main><section class="page on" data-p="">
 <div class="home-hero">
@@ -541,6 +576,14 @@ opacity:0;transform:translateY(14px) scale(.9);animation:geChip 10s ease infinit
 <figure class="res-shot"><img src="pin-campaign.webp" tabindex="0" role="button" alt="Pinterest Ads Manager: an active conversions campaign with $168.05 spend, 67.05 ROAS and $11.27k total order value. Press Enter to enlarge." title="Click to enlarge" loading="lazy"><figcaption>Source: Pinterest Ads Manager, conversion campaign for an e-commerce brand. Results are specific to this campaign and are not a guarantee for other accounts.</figcaption></figure>
 </div>
 <div class="cta reveal"><a class="btn flame" href="/marketing-case-studies/">See the full case study →</a><a class="btn" href="/contact-us/">Get results like this</a></div>
+</section>
+
+<section class="hsec" id="clients">
+<div class="hsec-head reveal"><p class="eyebrow">Clients</p><h2>Brands that <em>trust my work.</em></h2><p class="lede">Over 20 brands and small businesses have worked with me on design, Pinterest and Meta Ads.</p></div>
+<div class="cl-grid reveal"><div class="cl-t"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"></div><div class="cl-t"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"></div><div class="cl-t"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"></div><div class="cl-t"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"></div></div>
+<div class="cl-sub reveal"><p class="eyebrow">Featured client work</p></div>
+<div class="cl-work reveal"><a class="cl-w" href="/portfolio/"><span class="cl-im"><img src="sv02.jpg" alt="SV Deals Store design by Shaji visuals" loading="lazy"><img src="sv04.jpg" alt="" loading="lazy"></span><b>SV Deals Store</b><small>E-commerce ad creatives</small><i>View work →</i></a><a class="cl-w" href="/portfolio/"><span class="cl-im"><img src="pk04.jpg" alt="Pink Salt Wall design by Shaji visuals" loading="lazy"><img src="pk02.jpg" alt="" loading="lazy"></span><b>Pink Salt Wall</b><small>Product &amp; lifestyle creatives</small><i>View work →</i></a><a class="cl-w" href="/portfolio/"><span class="cl-im"><img src="sp13.jpg" alt="BuildNack design by Shaji visuals" loading="lazy"><img src="sp02.jpg" alt="" loading="lazy"></span><b>BuildNack</b><small>Construction brand creatives</small><i>View work →</i></a></div>
+<div class="cta reveal"><a class="btn flame" href="/client-review-submit/">Worked with me? Leave a review →</a><a class="btn" href="/portfolio/">See all projects</a></div>
 </section>
 
 <section class="hsec" id="industries">
@@ -895,4 +938,15 @@ setTimeout(function(){document.querySelectorAll('img[data-local]').forEach(funct
  if(!n||!/^\S+@\S+\.\S+$/.test(m)){f.querySelectorAll('input[name=n],input[name=e]').forEach(i=>{i.style.borderColor=(!i.value.trim()||(i.name==='e'&&!/^\S+@\S+\.\S+$/.test(i.value)))?'#ff6b81':''});return}
  const b='Name: '+n+'\nEmail: '+m+'\nService: '+d.get('s')+'\n\n'+(d.get('m')||'');
  location.href='mailto:sharjeelahmad1767@gmail.com?subject='+encodeURIComponent('Quote request: '+d.get('s'))+'&body='+encodeURIComponent(b)})})();
+</script><script>
+(function(){const nav=document.querySelector('nav.top');if(!nav)return;const links=[...nav.querySelectorAll('.pill a[data-m]')],ps={};nav.querySelectorAll('.mega').forEach(m=>ps[m.dataset.m]=m);let t;
+function open(k){clearTimeout(t);Object.keys(ps).forEach(n=>ps[n].classList.toggle('open',n===k));links.forEach(a=>a.classList.toggle('mopen',a.dataset.m===k))}
+const close=()=>{t=setTimeout(()=>open(null),150)};
+links.forEach(a=>{a.addEventListener('mouseenter',()=>matchMedia('(hover:hover)').matches&&open(a.dataset.m));a.addEventListener('mouseleave',close);a.addEventListener('focus',()=>open(a.dataset.m))});
+Object.values(ps).forEach(p=>{p.addEventListener('mouseenter',()=>clearTimeout(t));p.addEventListener('mouseleave',close)});
+nav.querySelectorAll('.pill a:not([data-m])').forEach(a=>a.addEventListener('mouseenter',()=>open(null)));
+nav.addEventListener('focusout',e=>{if(!nav.contains(e.relatedTarget))open(null)});
+addEventListener('keydown',e=>{if(e.key==='Escape')open(null)});
+addEventListener('scroll',()=>open(null),{passive:true});
+})();
 </script></body></html>
