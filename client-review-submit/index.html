@@ -770,7 +770,11 @@ addEventListener('scroll',()=>open(null),{passive:true});
 })();
 </script><style id="lbx">.lb-x{position:absolute;top:16px;right:18px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(0,0,0,.6);color:#fff;font:400 30px/1 sans-serif;cursor:pointer;z-index:2;display:grid;place-items:center;padding:0}.lb-x:hover{background:#01afe9;color:#041030}</style><script>(function(){const lb=document.getElementById("lb");if(!lb)return;let x=lb.querySelector(".lb-x");if(!x){x=document.createElement("button");x.className="lb-x";x.type="button";x.setAttribute("aria-label","Close image");x.textContent="×";lb.appendChild(x)}const close=()=>{lb.hidden=true};lb.addEventListener("click",close);x.addEventListener("click",e=>{e.stopPropagation();close()});addEventListener("keydown",e=>{if(e.key==="Escape")close()})})();</script><script>(function(){const wall=document.getElementById('rvWall');if(!wall)return;
 const stars=n=>'\u2605'.repeat(n)+'\u2606'.repeat(5-n);
-function draw(a){wall.textContent='';let sum=0;
+function norm(r){if(r&&!Array.isArray(r)){r=r.reviews||r.data||r.items||r.values||null}if(!Array.isArray(r))return[];
+if(r.length&&Array.isArray(r[0])){r=r.map(x=>({name:x[1]||x[0],rating:x[2],review:x[3]||x[2]}))}
+const g=(o,ks)=>{for(const k of Object.keys(o)){if(ks.includes(k.toLowerCase().trim()))return o[k]}return''};
+return r.map(o=>({name:g(o,['name','client','full name']),rating:g(o,['rating','stars','star']),review:g(o,['review','text','comment','message','feedback']),ok:g(o,['approved','status','show','published'])})).filter(x=>String(x.review).trim()&&!/^(false|no|0|rejected|pending)$/i.test(String(x.ok).trim()))}
+function draw(a){a=norm(a);if(!a.length)return;wall.textContent='';let sum=0;
 a.forEach((x,i)=>{const n=Math.max(1,Math.min(5,Math.round(+x.rating||5)));sum+=n;
 const c=document.createElement('article');c.className='rv-c'+(i%3===0?' big':'');
 const st=document.createElement('span');st.className='rv-stars';st.textContent=stars(n);st.setAttribute('aria-label',n+' out of 5 stars');
@@ -780,5 +784,5 @@ const nm=document.createElement('b');nm.textContent=x.name||'';by.append(av,nm);
 const avg=sum/a.length;document.getElementById('rvAvg').textContent=avg.toFixed(1);document.getElementById('rvSt').textContent=stars(Math.round(avg));
 document.getElementById('rvCnt').textContent='Based on '+a.length+' client review'+(a.length>1?'s':'');document.getElementById('rvSum').hidden=false}
 let c=null;try{c=JSON.parse(localStorage.getItem('sv_reviews')||'null')}catch(e){}
-if(Array.isArray(c)&&c.length)draw(c);
-(async()=>{try{const a=await(window.__rev||fetch(REVIEWS_API).then(r=>r.json()));if(Array.isArray(a)&&a.length){try{localStorage.setItem('sv_reviews',JSON.stringify(a))}catch(e){}draw(a)}}catch(e){}})()})();</script></body></html>
+if(c)draw(c);
+(async()=>{try{const a=await(window.__rev||fetch(REVIEWS_API).then(r=>r.json()));if(a){try{localStorage.setItem('sv_reviews',JSON.stringify(a))}catch(e){}draw(a)}}catch(e){}})()})();</script></body></html>
