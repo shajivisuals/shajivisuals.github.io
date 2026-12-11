@@ -454,7 +454,7 @@ addEventListener('scroll',()=>{const p=scrollY/Math.max(1,document.body.scrollHe
 $$('form[data-mail]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);const b=[...d].map(([k,v])=>k+': '+v).join('\n');
 location.href='mailto:sharjeelahmad1767@gmail.com?subject='+encodeURIComponent(f.dataset.mail+(d.get('Subject')?' — '+d.get('Subject'):''))+'&body='+encodeURIComponent(b)});
 
-const logos=['https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg','https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif','https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png','skylite-logo.webp'];
+const logos=['/salt-room-builder.png','https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg','https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif','https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png','skylite-logo.webp'];
 const grp=(h)=>Array(3).fill(logos).flat().map(u=>`<img src="${u}" alt="${h?'':'Client logo'}" ${h?'aria-hidden="true"':''}>`).join('');
 if($('#track'))$('#track').innerHTML=grp(0)+grp(1);
 

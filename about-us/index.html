@@ -428,17 +428,54 @@ nav.top .mega.open{opacity:1;visibility:visible;transform:none}
 .mc:hover i,.mc:focus-visible i{transform:scaleX(1)}
 @media(max-width:1199px){nav.top .mega{display:none}}
 @media(prefers-reduced-motion:reduce){nav.top .mega,.mc,.mc i,.mc-art,.mc-art img{transition:none}}
-</style></head><body>
+</style><style id="abdesign">
+body{background:#161a2b!important}
+nav.top{background:linear-gradient(90deg,#0b2f7c 0%,#2a2b98 55%,#4b2fa6 100%)!important;border-bottom:0!important}
+nav.top .btn.hq{background:transparent!important;color:#fff!important;border:2px solid rgba(255,255,255,.65);border-radius:4px;text-transform:uppercase;font-weight:700;box-shadow:none}
+.ab-hero{position:relative;padding:50px 0 110px;min-height:420px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left}
+.ab-hero::before{content:"";position:absolute;left:50%;width:100vw;transform:translateX(-50%);top:-160px;bottom:0;background:linear-gradient(180deg,#f1f3f7,#e7eaf2);z-index:-1}
+.ab-hero>*:not(.dsx-art){position:relative;z-index:1;max-width:50%}
+.ab-hero .eyebrow{color:#4b2fa6!important;margin:0 0 14px!important}
+.ab-hero h1,.ab-hero h1.long{font:300 clamp(2.2rem,4.2vw,4rem)/1.05 'Inter Tight',sans-serif!important;color:#17205a!important;text-align:left!important;margin:0!important;letter-spacing:-.03em}
+.ab-hero h1 em{font-style:normal!important;font-weight:700!important;color:#17205a!important;font-family:'Inter Tight',sans-serif!important;display:block}
+.ab-hero .lede,.ab-hero .lede.one{color:#2b3358!important;text-align:left!important;margin:20px 0 0!important}
+body{overflow-x:clip}
+.dsx-art{position:absolute!important;right:calc(50% - 50vw);top:-70px;width:min(60vw,860px);height:calc(100% + 130px);z-index:0!important;perspective:1800px;overflow:hidden}
+.dsx-stage{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(46deg) rotateZ(-32deg) scale(.86) translate(4%,0)}
+.dsx-stage img{position:absolute;display:block;object-fit:cover;border-radius:10px;box-shadow:-18px 26px 40px rgba(20,24,70,.35);border:1px solid rgba(255,255,255,.7);background:#fff;transition:transform .6s var(--ease)}
+.dsx-stage .c1{width:46%;aspect-ratio:2.4/1;left:4%;top:10%;transform:translateZ(10px);object-fit:contain}
+.dsx-stage .c2{width:36%;aspect-ratio:1.5/1;left:8%;top:60%;transform:translateZ(30px);object-fit:cover}
+.dsx-stage .c3{width:27%;aspect-ratio:3/4;left:44%;top:30%;transform:translateZ(70px)}
+.dsx-stage .c4{width:27%;aspect-ratio:3/4;left:66%;top:6%;transform:translateZ(110px)}
+.dsx-stage .c5{width:24%;aspect-ratio:1;left:70%;top:50%;transform:translateZ(50px)}
+.ab-hero:hover .dsx-stage .c4{transform:translateZ(150px)}
+.dsx-chip{position:absolute;z-index:2;padding:14px 22px;border-radius:14px;background:linear-gradient(135deg,rgba(214,206,255,.92),rgba(184,170,250,.88));border:1px solid rgba(255,255,255,.8);box-shadow:0 18px 36px rgba(60,40,150,.28);color:#2a1f7a;transform:rotate(-22deg) skewX(-8deg)}
+.dsx-chip b{display:block;font:700 1.9rem/1 'Inter Tight',sans-serif;font-style:italic}
+.dsx-chip span{font:600 12px/1.2 'Inter',sans-serif}
+.dsx-chip.k1{left:4%;top:42%}.dsx-chip.k2{right:10%;top:68%}.dsx-chip.k3{left:40%;bottom:8%}
+.dsx-down{position:absolute!important;left:50%;bottom:-44px;transform:translateX(-50%);width:88px;height:88px;border-radius:50%;background:#141831;border:5px solid #fff;display:grid;place-items:center;cursor:pointer;z-index:3;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.ab-hero .dsx-art{right:calc(50% - 50vw);top:-70px}
+.dsx-chip.k1{left:4%;top:42%}.dsx-chip.k2{right:10%;top:68%}.dsx-chip.k3{left:40%;bottom:8%}
+.page .split{margin-top:70px}
+@media(max-width:900px){.ab-hero>*:not(.dsx-art){max-width:100%}.ab-hero .dsx-art{position:relative!important;right:auto;top:auto;width:100%;height:360px;margin-top:20px;order:9}.dsx-stage{transform:rotateX(46deg) rotateZ(-32deg) scale(.8)}.dsx-chip.k3{display:none}.dsx-chip{padding:9px 14px}.dsx-chip b{font-size:1.2rem}.dsx-down{width:64px;height:64px;bottom:-32px}}
+</style>
+</head><body>
 <div class="glow" id="glow"></div>
 <nav class="top"><a class="brand" href="/"><img src="/logo-mark.webp" data-local="logo-mark.webp" alt="Shaji visuals logo"><span>Shaji visuals<small>Marketing &amp; Branding</small></span></a>
 <div class="pill" id="pill"><a href="/">Home</a><a href="/about-us/" class="on" aria-current="page">About</a><a data-m="services" href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a data-m="cases" href="/marketing-case-studies/">Case Studies</a><a href="/clients/">Clients</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a></div><div style="display:flex;gap:10px"><a class="btn hq" href="/contact-us/"><span class="hq-l">Get a Free Quote</span><span class="hq-s">Free Quote</span></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button></div><div class="mega" data-m="services" role="region" aria-label="Services menu"><div class="mega-in"><a class="mc" href="/graphic-design/"><span class="mc-art pr"><img class="a" src="/sv02.jpg" alt="" loading="lazy"><img class="b" src="/sv04.jpg" alt="" loading="lazy"></span><b>Graphic Design</b><i></i></a><a class="mc" href="/pinterest-marketing/"><span class="mc-art pr"><img class="a" src="/pk04.jpg" alt="" loading="lazy"><img class="b" src="/pk02.jpg" alt="" loading="lazy"></span><b>Pinterest Marketing</b><i></i></a><a class="mc" href="/meta-ads/"><span class="mc-art pr"><img class="a" src="/sv05.jpg" alt="" loading="lazy"><img class="b" src="/sv06.jpg" alt="" loading="lazy"></span><b>Meta Ads</b><i></i></a><a class="mc" href="/services/#pricing"><span class="mc-art one"><img src="/mega-pricing.webp" alt="" loading="lazy"></span><b>Pricing &amp; Packages</b><i></i></a></div></div><div class="mega" data-m="cases" role="region" aria-label="Case studies menu"><div class="mega-in mega-2"><a class="mc" href="/marketing-case-studies/#pinterest"><span class="mc-art one"><img src="/pin-campaign.webp" alt="" loading="lazy"></span><b>Pinterest Ads Case Study</b><i></i></a><a class="mc" href="/marketing-case-studies/#meta"><span class="mc-art one"><img src="/meta-campaign.webp" alt="" loading="lazy" style="object-position:right bottom"></span><b>Meta Ads Case Study</b><i></i></a></div></div></nav>
 <div class="sheet" id="sheet"><a href="/">Home</a><a href="/about-us/" aria-current="page">About</a><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/marketing-case-studies/">Case Studies</a><a href="/clients/">Clients</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a><a href="/contact-us/">Contact</a></div>
 <div class="lb" id="lb" hidden><img alt=""></div>
-<main><section class="page on" data-p="about-us"><h1 class="long">About <em>Sharjeel Ahmad</em></h1>
-<p class="lede one">A quick look at who I am and how I help brands grow through design and marketing.</p>
+<main><section class="page on" data-p="about-us"><div class="ab-hero"><div class="dsx-art" aria-hidden="true"><div class="dsx-stage">
+<img class="c1" src="/meta-campaign.webp" alt=""><img class="c2" src="/pk04.jpg" alt=""><img class="c3" src="/pk02.jpg" alt=""><img class="c4" src="/sv02.jpg" alt=""><img class="c5" src="/sp13.jpg" alt="">
+</div>
+<div class="dsx-chip k1"><b>15.87×</b><span>Meta Ads ROAS</span></div>
+<div class="dsx-chip k2"><b>67×</b><span>Pinterest ROAS</span></div>
+<div class="dsx-chip k3"><b>1000+</b><span>Designs created</span></div>
+</div><!--/dsx--><p class="eyebrow">About me</p><h1 class="long">About <em>Sharjeel Ahmad</em></h1>
+<p class="lede one">A quick look at who I am and how I help brands grow through design, marketing, organic reach and lead generation.</p></div>
 <div class="split reveal"><div class="pf-me me-reveal"><img class="dots" src="about-image-dots.webp" alt="Sharjeel Ahmad, graphic designer and Pinterest marketing specialist" width="720" height="900" loading="lazy" decoding="async"><img class="real" src="about-image.webp" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async"></div>
 <div><p>I'm Sharjeel Ahmad, a freelance graphic designer and digital marketer based in Pakistan. I work with brands and small businesses to create visuals that grab attention and campaigns that actually convert. Whether it's a single social media post, a full Pinterest strategy, or a Meta ad campaign, I focus on combining creativity with real results. I believe good design isn't just about looking nice. It's about making people stop scrolling and take action.</p>
-<p>This is where I share a bit about how I work. I specialize in three areas: graphic design for social media, Pinterest marketing to grow organic reach, and Meta ads to turn attention into real leads and sales. I got into this because most small businesses had either great products with weak visuals, or nice designs with no strategy behind them. So I offer both together. What sets me apart is understanding how design and marketing work as one, not two separate things.</p></div></div>
+<p>This is where I share a bit about how I work. I specialize in four areas: graphic design for social media, Pinterest marketing to grow organic reach, Meta ads to turn attention into real leads and sales, and organic growth on social accounts, where I create content that earns views and turn those views into real enquiries and leads through DMs. I got into this because most small businesses had either great products with weak visuals, or nice designs with no strategy behind them. So I offer both together. What sets me apart is understanding how design and marketing work as one, not two separate things.</p></div></div>
 <div class="resume reveal"><h2>My <em>experience</em></h2>
 <p class="lede" style="margin-left:0;text-align:left">Organic Growth + Paid Campaigns Expert | Pinterest Ads Specialist | Social Media Marketing &amp; Graphic Design</p>
 <div class="tl"><div class="tl-i"><span class="tl-d">March 2026 – Present</span><h3>Graphic Designer &amp; Social Media Manager</h3><p class="tl-c">SV Deals Store · United States</p><ul><li>Design social media posts and promotional creatives for products, offers and shopping campaigns</li><li>Keep a clean, consistent brand look across every post, from product ads to festive and sale graphics</li><li>Manage the brand's social media content so every post is built to make people stop scrolling</li></ul></div><div class="tl-i"><span class="tl-d">January 2024 – Present</span><h3>Social Media Marketing Specialist</h3><p class="tl-c">Skylite Corporation · Punjab, Pakistan</p><ul><li>Plan and run social media marketing focused on organic growth and results-driven creative</li><li>Set up and run Meta Ads aimed at sales, leads and brand awareness</li><li>Run Pinterest paid campaigns and growth strategy with pin design, keyword research and SEO</li></ul></div><div class="tl-i"><span class="tl-d">May 2023 – Present</span><h3>Graphic Designer · Self Employed</h3><p class="tl-c">Faisalabad, Punjab, Pakistan</p><ul><li>Created engaging social media designs for personal and small brand use</li><li>Specialized in Canva &amp; Photoshop, with clean visuals and strong branding</li><li>Designed sports, festive, movie-style and product branding posters (see my Portfolio)</li><li>Focused on 100% organic audience reach</li></ul></div><div class="tl-i"><span class="tl-d">March 2022 – January 2024</span><h3>Social Media Marketing Specialist</h3><p class="tl-c">Tasrie German</p><ul><li>Handled social media marketing for an international company for nearly two years</li><li>Worked on content and organic growth strategy for the brand's social channels</li></ul></div></div>
@@ -456,7 +493,7 @@ addEventListener('scroll',()=>{const p=scrollY/Math.max(1,document.body.scrollHe
 $$('form[data-mail]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);const b=[...d].map(([k,v])=>k+': '+v).join('\n');
 location.href='mailto:sharjeelahmad1767@gmail.com?subject='+encodeURIComponent(f.dataset.mail+(d.get('Subject')?' — '+d.get('Subject'):''))+'&body='+encodeURIComponent(b)});
 
-const logos=['https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg','https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif','https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png','skylite-logo.webp'];
+const logos=['/salt-room-builder.png','https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg','https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif','https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png','skylite-logo.webp'];
 const grp=(h)=>Array(3).fill(logos).flat().map(u=>`<img src="${u}" alt="${h?'':'Client logo'}" ${h?'aria-hidden="true"':''}>`).join('');
 if($('#track'))$('#track').innerHTML=grp(0)+grp(1);
 
