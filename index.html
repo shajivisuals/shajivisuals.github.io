@@ -523,7 +523,51 @@ nav.top .mega.open{opacity:1;visibility:visible;transform:none}
 .cl-w i{font-style:normal;margin:14px 22px 0;color:#01afe9;font-weight:600;font-size:14.5px}
 .cl-w:hover{transform:translateY(-8px);border-color:rgba(1,175,233,.7);box-shadow:0 0 40px rgba(1,175,233,.3),0 24px 50px rgba(0,0,0,.45)}
 @media(max-width:800px){.cl-grid{grid-template-columns:1fr 1fr}.cl-work{grid-template-columns:1fr}}
-</style></head><body>
+</style>
+<style id="dshome">
+body{overflow-x:clip}
+.home-hero::before{content:"SHAJI VISUALS";position:absolute;left:0;width:100%;text-align:center;overflow:hidden;top:34%;font:800 10.5vw/1 'Inter Tight',sans-serif;letter-spacing:-.04em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);pointer-events:none;z-index:0}
+.home-hero::after{content:"";position:absolute;top:-60px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:radial-gradient(60% 70% at 18% 20%,rgba(1,175,233,.22),transparent 70%),radial-gradient(50% 60% at 85% 10%,rgba(106,92,240,.24),transparent 70%);pointer-events:none;z-index:-1}
+.home-hero .btn.flame{border-radius:999px}
+.hsec-head h2{position:relative;padding-bottom:22px}
+.hsec-head h2::after{content:"";position:absolute;left:50%;bottom:0;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,#01afe9,#6a5cf0);transform:translateX(-50%)}
+.dsh-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.dsh-l{position:sticky;top:110px}
+.dsh-l h2{font:600 clamp(2rem,3.6vw,3.3rem)/1.08 'Inter Tight',sans-serif;letter-spacing:-.03em;margin:14px 0 18px;text-wrap:balance}
+.dsh-l h2 em{color:#35c8ff}
+.dsh-l .lede{text-align:left;margin:0 0 26px;max-width:460px}
+.dsh-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.dsh-list a{display:grid;grid-template-columns:54px 1fr 40px;gap:14px;align-items:center;padding:26px 8px;border-bottom:1px solid var(--hair);color:#fff;text-decoration:none;position:relative;transition:background .3s,padding .3s}
+.dsh-list a::before{content:"";position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,rgba(1,175,233,.16),transparent);transition:width .35s}
+.dsh-list a:hover::before,.dsh-list a:focus-visible::before{width:100%}
+.dsh-list a:hover{padding-left:18px}
+.dsh-list .n{font:italic 400 1.2rem 'Times New Roman',serif;color:#35c8ff}
+.dsh-list .t{position:relative}
+.dsh-list b{display:block;font:600 clamp(1.3rem,2.2vw,1.9rem)/1.15 'Inter Tight',sans-serif;letter-spacing:-.02em}
+.dsh-list small{display:block;color:var(--soft);font-size:14.5px;margin-top:6px;max-width:520px}
+.dsh-list i{font-style:normal;font-size:1.5rem;color:#35c8ff;transition:transform .3s;position:relative}
+.dsh-list a:hover i{transform:translateX(6px)}
+.dsh-cta{margin:100px auto 0;max-width:1184px;border-radius:26px;padding:clamp(28px,4vw,52px);display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:linear-gradient(110deg,#01afe9,#4a5cf0 60%,#6a5cf0);box-shadow:0 30px 80px rgba(1,175,233,.22);position:relative;overflow:hidden}
+.dsh-cta::after{content:"";position:absolute;right:-60px;top:-80px;width:300px;height:300px;border-radius:50%;border:48px solid rgba(255,255,255,.1)}
+.dsh-cta h2{font:600 clamp(1.7rem,3.2vw,2.8rem)/1.1 'Inter Tight',sans-serif;letter-spacing:-.03em;margin:0 0 8px}
+.dsh-cta em{font-family:'Times New Roman',serif;font-weight:400}
+.dsh-cta p{margin:0;color:rgba(255,255,255,.88)}
+.dsh-cta .btn{background:#fff;color:#0a1030;position:relative;z-index:1;border-radius:999px}
+.dsh-mg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1184px;margin:46px auto 0}
+.dsh-m{background:linear-gradient(180deg,#0c1840,#080f2a);border:1px solid rgba(255,255,255,.1);border-top:4px solid #01afe9;border-radius:18px;padding:30px 22px;text-align:left;transition:transform .3s,box-shadow .3s}
+.dsh-m:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(1,175,233,.18)}
+.dsh-m b{display:block;font:700 clamp(2.2rem,4vw,3.4rem)/1 'Inter Tight',sans-serif;letter-spacing:-.03em;background:linear-gradient(90deg,#8fb0ff,#35c8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dsh-m span{display:block;font-weight:600;margin:12px 0 6px}
+.dsh-m small{color:var(--soft);font-size:13.5px}
+.dsh-steps{grid-template-columns:1fr!important;max-width:900px;margin:46px auto 0;gap:0!important;counter-reset:s;border-left:2px solid rgba(1,175,233,.35);padding-left:0}
+.dsh-steps .step{position:relative;padding:8px 0 38px 54px;background:none!important;border:0!important;box-shadow:none!important;text-align:left}
+.dsh-steps .step::before{content:"";position:absolute;left:-9px;top:14px;width:16px;height:16px;border-radius:50%;background:#01afe9;box-shadow:0 0 0 6px rgba(1,175,233,.2)}
+.dsh-steps .step .num{font:italic 400 1.1rem 'Times New Roman',serif;color:#35c8ff;display:block;margin-bottom:4px}
+.dsh-steps .step h3{font-size:clamp(1.5rem,2.6vw,2.2rem)}
+@media(max-width:900px){.dsh-split{grid-template-columns:1fr}.dsh-l{position:static}.dsh-mg{grid-template-columns:repeat(2,1fr)}.home-hero::before{top:30%}}
+@media(max-width:520px){.dsh-list a{grid-template-columns:36px 1fr 24px;padding:20px 4px}.dsh-mg{gap:10px}.dsh-m{padding:22px 16px}}
+</style>
+</head><body>
 <div class="glow" id="glow"></div>
 <nav class="top"><a class="brand" href="/"><img src="/logo-mark.webp" data-local="logo-mark.webp" alt="Shaji visuals logo"><span>Shaji visuals<small>Marketing &amp; Branding</small></span></a>
 <div class="pill" id="pill"><a href="/" class="on" aria-current="page">Home</a><a href="/about-us/">About</a><a data-m="services" href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a data-m="cases" href="/marketing-case-studies/">Case Studies</a><a href="/clients/">Clients</a><a href="/blog/">Blog</a><a href="/client-review-submit/">Reviews</a></div><div style="display:flex;gap:10px"><a class="btn hq" href="/contact-us/"><span class="hq-l">Get a Free Quote</span><span class="hq-s">Free Quote</span></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button></div><div class="mega" data-m="services" role="region" aria-label="Services menu"><div class="mega-in"><a class="mc" href="/graphic-design/"><span class="mc-art pr"><img class="a" src="/sv02.jpg" alt="" loading="lazy"><img class="b" src="/sv04.jpg" alt="" loading="lazy"></span><b>Graphic Design</b><i></i></a><a class="mc" href="/pinterest-marketing/"><span class="mc-art pr"><img class="a" src="/pk04.jpg" alt="" loading="lazy"><img class="b" src="/pk02.jpg" alt="" loading="lazy"></span><b>Pinterest Marketing</b><i></i></a><a class="mc" href="/meta-ads/"><span class="mc-art pr"><img class="a" src="/sv05.jpg" alt="" loading="lazy"><img class="b" src="/sv06.jpg" alt="" loading="lazy"></span><b>Meta Ads</b><i></i></a><a class="mc" href="/services/#pricing"><span class="mc-art one"><img src="/mega-pricing.webp" alt="" loading="lazy"></span><b>Pricing &amp; Packages</b><i></i></a></div></div><div class="mega" data-m="cases" role="region" aria-label="Case studies menu"><div class="mega-in mega-2"><a class="mc" href="/marketing-case-studies/#pinterest"><span class="mc-art one"><img src="/pin-campaign.webp" alt="" loading="lazy"></span><b>Pinterest Ads Case Study</b><i></i></a><a class="mc" href="/marketing-case-studies/#meta"><span class="mc-art one"><img src="/meta-campaign.webp" alt="" loading="lazy" style="object-position:right bottom"></span><b>Meta Ads Case Study</b><i></i></a></div></div></nav>
@@ -543,9 +587,14 @@ nav.top .mega.open{opacity:1;visibility:visible;transform:none}
 
 <div class="trust reveal"><p class="eyebrow">Brands I've worked with</p><div class="trust-m" aria-label="Client logos"><div class="trust-t"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"></div></div></div>
 
-<section class="hsec" id="services-home">
-<div class="hsec-head reveal"><p class="eyebrow">What I do</p><h2>Design and marketing, <em>under one roof.</em></h2><p class="lede">Pick one service or combine them. Either way, the creative and the campaign come from the same person.</p></div>
-<div class="svc reveal"><a href="/graphic-design/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><h3>Graphic Design</h3><p>Social media posts, ad creatives, posters and product promotions that make people stop scrolling.</p><ul><li>Social media &amp; ad creatives</li><li>Posters &amp; festive designs</li><li>Product promotion designs</li></ul><span class="go">See my designs →</span></a><a href="/pinterest-marketing/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c0-5 1-8 3.5-8"/><circle cx="12" cy="9" r="6"/><path d="M9 9h.01M12 6h.01"/></svg></span><h3>Pinterest Marketing</h3><p>Pin design, Pinterest SEO and Pinterest Ads that bring shoppers to your store.</p><ul><li>Business account &amp; catalog setup</li><li>Conversion tracking</li><li>Ads built for purchases</li></ul><span class="go">See Pinterest work →</span></a><a href="/meta-ads/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 15c0-4.4 2.2-8 4.8-8 3.1 0 5.3 9 8.7 9 2.1 0 3.5-1.8 3.5-4.3S17.9 8 16 8c-3.2 0-5.4 9-8.6 9C4.8 17 2.5 17 2.5 15z"/></svg></span><h3>Meta Ads</h3><p>Facebook and Instagram campaigns for sales, leads and brand awareness, with the creatives included.</p><ul><li>Sales &amp; lead campaigns</li><li>Pixel &amp; tracking setup</li><li>Ongoing optimisation</li></ul><span class="go">How I run Meta Ads →</span></a></div>
+<section class="hsec dsh-sol" id="services-home">
+<div class="dsh-split reveal"><div class="dsh-l"><p class="eyebrow">What I do</p><h2>Delivering <em>custom solutions</em> that grow your brand.</h2><p class="lede">Pick one service or combine them. Either way, the creative and the campaign come from the same person.</p><a class="btn flame" href="/contact-us/">Get a Free Quote →</a></div>
+<ul class="dsh-list">
+<li><a href="/graphic-design/"><span class="n">01</span><span class="t"><b>Graphic Design</b><small>Social media posts, ad creatives, posters and product promotions that make people stop scrolling.</small></span><i>→</i></a></li>
+<li><a href="/pinterest-marketing/"><span class="n">02</span><span class="t"><b>Pinterest Marketing</b><small>Pin design, Pinterest SEO and Pinterest Ads that bring shoppers to your store.</small></span><i>→</i></a></li>
+<li><a href="/meta-ads/"><span class="n">03</span><span class="t"><b>Meta Ads</b><small>Facebook and Instagram campaigns for sales, leads and brand awareness, with creatives included.</small></span><i>→</i></a></li>
+<li><a href="/services/#pricing"><span class="n">04</span><span class="t"><b>Pricing &amp; Packages</b><small>Clear packages for design, Pinterest and Meta Ads, so you know the cost upfront.</small></span><i>→</i></a></li>
+</ul></div>
 </section>
 
 <section class="hsec" id="work">
@@ -578,6 +627,19 @@ nav.top .mega.open{opacity:1;visibility:visible;transform:none}
 <div class="cta reveal"><a class="btn flame" href="/marketing-case-studies/">See the full case study →</a><a class="btn" href="/contact-us/">Get results like this</a></div>
 </section>
 
+<section class="dsh-cta reveal"><div><h2>Ready to discuss <em>your project?</em></h2><p>Tell me about your brand and goals. I'll reply with the next steps.</p></div><a class="btn" href="/contact-us/">Get a Free Quote →</a></section>
+
+<section class="hsec dsh-meas" id="measure">
+<div class="hsec-head reveal"><p class="eyebrow">Results</p><h2>Results you <em>can measure.</em></h2><p class="lede">Real numbers from campaigns I ran, taken from Pinterest Ads Manager and Meta Ads Manager.</p></div>
+<div class="dsh-mg reveal">
+<div class="dsh-m"><b>67×</b><span>Pinterest ROAS</span><small>$168 ad spend → $11.27K order value</small></div>
+<div class="dsh-m"><b>15.87×</b><span>Meta Ads ROAS</span><small>$8,012 spent → $127,190 results value</small></div>
+<div class="dsh-m"><b>1000+</b><span>Designs created</span><small>Posts, ads, posters and product creatives</small></div>
+<div class="dsh-m"><b>20+</b><span>Clients &amp; brands</span><small>In Pakistan, the US and beyond</small></div>
+</div>
+<div class="cta reveal"><a class="btn flame" href="/marketing-case-studies/">See the case studies →</a></div>
+</section>
+
 <section class="hsec" id="clients">
 <div class="hsec-head reveal"><p class="eyebrow">Clients</p><h2>Brands that <em>trust my work.</em></h2><p class="lede">Over 20 brands and small businesses have worked with me on design, Pinterest and Meta Ads.</p></div>
 <div class="cl-grid reveal"><div class="cl-t"><img src="https://static.wixstatic.com/media/6ce1f0_f1e9940bb9f14c119d92dc5575498d46~mv2.jpg/v1/fill/w_298,h_76,al_c,q_80/Pinterest%20logo.jpg" alt="Client logo" loading="lazy"></div><div class="cl-t"><img src="https://static.wixstatic.com/media/6ce1f0_5789e871335a42b1a827a8050b56efc7~mv2.avif/v1/fill/w_384,h_56,al_c,q_80/Webp_Logo_1_220x_2x.avif" alt="Client logo" loading="lazy"></div><div class="cl-t"><img src="https://static.wixstatic.com/media/6ce1f0_ffca5c6dc8ae43b48867896ac348a5e2~mv2.png/v1/fill/w_333,h_85,al_c,q_85/logo-B3tTeZC5.png" alt="Client logo" loading="lazy"></div><div class="cl-t"><img src="skylite-logo.webp" alt="Client logo" loading="lazy"></div></div>
@@ -594,7 +656,7 @@ nav.top .mega.open{opacity:1;visibility:visible;transform:none}
 
 <section class="hsec" id="process">
 <div class="hsec-head reveal"><p class="eyebrow">Process</p><h2>How we'll <em>work together.</em></h2><p class="lede">A simple four-step approach, so you always know what happens next.</p></div>
-<div class="steps">
+<div class="steps dsh-steps">
 <div class="step reveal" style="--d:0s"><span class="num">01</span><h3>Discover</h3><p>I start by understanding your brand, your audience and what you want the design or campaign to achieve.</p></div>
 <div class="step reveal" style="--d:.08s"><span class="num">02</span><h3>Plan</h3><p>Together we decide the design or marketing direction: visuals, platforms, keywords and budget.</p></div>
 <div class="step reveal" style="--d:.16s"><span class="num">03</span><h3>Create</h3><p>I design the creatives and set up the campaigns, with a clean, consistent look across every post or ad.</p></div>
