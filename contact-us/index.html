@@ -845,9 +845,9 @@ const out=await Promise.all(files.map(shrink));const tot=out.reduce((a,b)=>a+b.s
 if(tot>LIM){msg.className='ct-msg er';msg.textContent='Attachments are too large (max about 4.5 MB total). Please remove a file or send smaller images.';btn.disabled=false;btn.innerHTML=old;return}
 out.forEach(x=>d.append('attachment',x,x.name));
 d.append('_subject','New enquiry — '+(f.elements.Subject.value||'Shaji Visuals website'));d.append('_template','table');d.append('_captcha','false');d.append('_replyto',f.elements.Email.value);
-const r=await fetch('https://formsubmit.co/ajax/info@shajivisuals.co.uk',{method:'POST',body:d,headers:{Accept:'application/json'}});const j=await r.json().catch(()=>({}));
-if(r.ok&&(j.success===true||j.success==='true')){msg.className='ct-msg ok';msg.textContent='Thank you! Your message has been sent. I will reply to you soon.';f.reset();files=[];render()}else throw new Error(j.message||'fail')}
-catch(err){msg.className='ct-msg er';msg.innerHTML='Message could not be sent. Please email <a href="mailto:info@shajivisuals.co.uk">info@shajivisuals.co.uk</a> directly or WhatsApp me.'}
+const r=await fetch('https://formsubmit.co/ajax/c5c169ec2c98aea92f6f7cd48d980e04',{method:'POST',body:d,headers:{Accept:'application/json'}});const j=await r.json().catch(()=>({}));
+if(r.ok&&(j.success===true||j.success==='true')){msg.className='ct-msg ok';msg.textContent='Thank you! Your message has been sent. I will reply to you soon.';f.reset();files=[];render()}else{const m=(j.message||'').toString();if(/activat/i.test(m)){msg.className='ct-msg ok';msg.textContent='Almost done! The form needs a one-time activation. Check info@shajivisuals.co.uk for the FormSubmit activation email.'}else{const er=new Error(m||'fail');er.srv=m;throw er}}}
+catch(err){msg.className='ct-msg er';msg.innerHTML='Message could not be sent'+(err&&err.srv?' ('+err.srv.replace(/</g,'')+')':'')+'. Please email <a href="mailto:info@shajivisuals.co.uk">info@shajivisuals.co.uk</a> directly or WhatsApp me.'}
 btn.disabled=false;btn.innerHTML=old}})();
 </script>
 </body></html>
